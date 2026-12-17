@@ -1,0 +1,20 @@
+$MeshFormat
+2.2 0 8
+$EndMeshFormat
+$PhysicalNames
+2
+1 1 "right"
+2 2 "plate"
+$EndPhysicalNames
+$Nodes
+4
+1 0 0 0
+2 1 0 0
+3 1 0 1
+4 0 0 1
+$EndNodes
+$Elements
+2
+1 1 2 1 2 3 2
+2 3 2 2 1 1 4 3 2
+$EndElements

@@ -23,4 +23,7 @@
   <ItemGroup>
     <ProjectReference Include="..\src\MGroup.MSolve.Core.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Meshes\Data\*.msh" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>
